@@ -61,8 +61,8 @@ DriveXPress brings multiple automobile-related services together in one user-fri
 
 | Technology | Purpose |
 |---|---|
-| HTML5 | Website structure |
-| CSS3 | Styling and layout |
+| HTML | Website structure |
+| CSS | Styling and layout |
 | JavaScript | Client-side functionality |
 | PHP | Backend development |
 | MySQL | Database management |
