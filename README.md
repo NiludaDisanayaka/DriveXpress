@@ -57,6 +57,29 @@ DriveXPress brings multiple automobile-related services together in one user-fri
 - Responsive website design.
 - Organized vehicle browsing experience.
 
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <th width="50%">Home Page</th>
+    <th width="50%">New Cars Page</th>
+  </tr>
+  <tr>
+    <td valign="top"><img src="screenshots/Home%20page.png" alt="Home page" width="100%"></td>
+    <td valign="top"><img src="screenshots/New%20cars%20page.png" alt="New cars page" width="100%"></td>
+  </tr>
+  <tr>
+    <th>Book a Test Drive</th>
+    <th>Finance Options</th>
+  </tr>
+  <tr>
+    <td valign="top"><img src="screenshots/Book%20a%20test%20Drive.png" alt="Book a test drive" width="100%"></td>
+    <td valign="top"><img src="screenshots/Finance%20Option.png" alt="Finance options" width="100%"></td>
+  </tr>
+</table>
+
+---
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
